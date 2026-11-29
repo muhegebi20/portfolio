@@ -76,7 +76,7 @@ export function Footer({ footer, header }: FooterProps) {
                   {header.email}
                 </a>
               </li>
-              <li className="text-text-secondary text-sm">{header.location}</li>
+              <li className="text-text-secondary text-sm">📍 {header.location}</li>
             </ul>
           </div>
         </div>

@@ -2,8 +2,8 @@
   "header": {
     "name": "Muhammedamin Gebi Sinkero",
     "title": "Software Developer | Computer Engineer",
-    "location": "Bursa, Türkiye",
-    "email": "muhegebi2021@gmail.com",
+    "location": "İstanbul, Türkiye",
+    "email": "muhegebi.job@gmail.com",
     "phone": "",
     "links": {
       "linkedin": "https://www.linkedin.com/in/muhammedamin-s-609a08222/",
@@ -74,38 +74,53 @@
   ],
   "projects": [
     {
+      "name": "ONEKE Electronics Corporate Website",
+      "description": "Corporate website for ONEKE ELECTRONICS PLC, an Ethiopian home appliance distributor. Fully responsive, pre-rendered to static HTML and SEO-optimized from start to finish, deployed to Vercel on a custom domain.",
+      "details": [
+        "Designed and built section by section with the client, from the brand sheet to desktop, tablet and mobile layouts",
+        "Five product category pages with photo galleries, a contact form with subject pre-selection, Google Maps location and keyboard-accessible navigation",
+        "Every page pre-rendered at build time, so search engines and AI assistants can read the full content without JavaScript",
+        "SEO: per-page meta, canonical and Open Graph tags, schema.org JSON-LD, auto-generated sitemap.xml and robots.txt, and real 404 responses",
+        "Domain verified in Google Search Console and Bing Webmaster Tools, with the sitemap submitted to both",
+        "All copy kept in JSON files, ready for Turkish and Amharic translations"
+      ],
+      "tech_stack": ["TypeScript", "ReactJs", "TailwindCss", "Vite", "Vercel", "SEO"],
+      "image": "oneke-electronics.webp",
+      "link": "https://www.onekeelectronics.et"
+    },
+    {
       "name": "PECS: Prompt Engineering Competency Assessment Platform",
       "description": "LLM-powered prompt engineering competency assessment platform, built as a capstone project with a teammate. Integrated Google OAuth 2.0 and JWT authentication, and optimized EF Core queries with AsNoTracking and AsSplitQuery to improve the LLM integration layer.",
       "tech_stack": ["Angular", "ASP.NET Core", "PostgreSQL", "Google OAuth 2.0", "JWT"],
-      "image": "",
+      "image": "pecs.webp",
       "link": "https://github.com/xash3000/PECS"
     },
     {
       "name": "Hotel Business Website",
       "description": "A modern, responsive hotel website template designed for small and medium-sized hotels. Features room showcases, image galleries, WhatsApp booking integration, inquiry forms, Google Maps location display, and mobile-first design. Built with a focus on increasing direct customer inquiries and creating a professional online presence.",
       "tech_stack": ["TypeScript", "ReactJs", "TailwindCss"],
-      "image": "hotel-website.png",
+      "image": "hotel-website.webp",
       "link": "https://hotel-demo-olive.vercel.app"
     },
     {
       "name": "DepremKit",
       "description": "Mobile application offering machine learning-based personalized emergency kit recommendations for earthquakes and disasters. Built for the Digital Earthquake Hackathon, where it won 2nd place.",
       "tech_stack": ["React Native", "Node.js", "REST APIs", "SQLite"],
-      "image": "depremkit.jpg",
+      "image": "depremkit.webp",
       "link": "https://github.com/depremind/depremkit"
     },
     {
       "name": "CDC Data Pipeline System",
       "description": "Implemented a Change Data Capture system with automated synchronization between SQL and NoSQL databases with low latency and reporting capabilities.",
       "tech_stack": ["PostgreSQL", "MongoDB", "Python", "SQLAlchemy"],
-      "image": "cdc-pipeline.png",
+      "image": "cdc-pipeline.webp",
       "link": "https://github.com/muhegebi20/CDC_Project"
     },
     {
       "name": "Hotel Management System",
       "description": "Team-based project implementing a hotel management system using MVC architecture with full CRUD operations and MongoDB integration.",
       "tech_stack": ["C#", "Windows Forms", "MongoDB"],
-      "image": "hotel-management.png",
+      "image": "hotel-management.webp",
       "link": "https://github.com/muhegebi20/hotel-mangement-system"
     },
     {

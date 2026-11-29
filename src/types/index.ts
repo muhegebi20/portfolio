@@ -32,6 +32,7 @@ export interface Language {
 export interface Project {
   name: string;
   description: string;
+  details?: string[];
   tech_stack: string[];
   image: string;
   link: string;

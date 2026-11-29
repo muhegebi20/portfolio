@@ -17,7 +17,6 @@ function App() {
       <main className="flex-1">
         <Hero 
           home={data.home} 
-          name={data.header.name} 
           email={data.header.email}
           resume={data.header.links}
         />
@@ -25,7 +24,7 @@ function App() {
         <Skills skills={data.skills} languages={data.languages} />
         <Projects projects={data.projects} />
         <Experience experience={data.experience} />
-        <Contact contact={data.contact} />
+        <Contact />
       </main>
 
       <Footer footer={data.footer} header={data.header} />

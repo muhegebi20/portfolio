@@ -1,6 +1,7 @@
+import { useId, useState } from 'react'
 import type { Project } from '../../types'
 
-const projectImages = import.meta.glob('../../assets/projects/*.{jpg,jpeg,png,webp,svg}', { eager: true })
+const projectImages = import.meta.glob('../../assets/projects/*.{webp,svg}', { eager: true })
 
 function getProjectImage(filename: string): string | undefined {
   const entry = Object.entries(projectImages).find(([path]) => path.endsWith(filename))
@@ -17,6 +18,9 @@ interface ProjectsProps {
 
 function ProjectCard({ project }: { project: Project }) {
   const imageSrc = project.image ? getProjectImage(project.image) : undefined
+  const [expanded, setExpanded] = useState(false)
+  const hasDetails = !!project.details?.length
+  const detailsId = useId()
 
   return (
     <article className="card text-left overflow-hidden p-0">
@@ -34,7 +38,44 @@ function ProjectCard({ project }: { project: Project }) {
 
       <div className="p-6">
         <h3 className="text-lg font-semibold text-white mb-2">{project.name}</h3>
-        <p className="text-text-secondary text-sm mb-4">{project.description}</p>
+        <p className="text-text-secondary text-sm mb-6">
+          {project.description}
+          {hasDetails && !expanded && (
+            <>
+              {' '}
+              <button
+              type="button"
+              onClick={() => setExpanded((v) => !v)}
+              aria-expanded={expanded}
+              aria-controls={detailsId}
+              className="text-neon-lime font-medium hover:underline"
+            >
+              Read more...
+            </button>
+            </>
+          )}
+        </p>
+
+        {hasDetails && expanded && (
+          <div className="mb-6 -mt-3">
+            <ul id={detailsId} className="list-disc pl-5 space-y-1 text-text-secondary text-sm mb-2">
+              {project.details!.map((d) => (
+                <li key={d}>{d}</li>
+              ))}
+            </ul>
+            <span className="text-sm">
+              <button
+              type="button"
+              onClick={() => setExpanded((v) => !v)}
+              aria-expanded={expanded}
+              aria-controls={detailsId}
+              className="text-neon-lime font-medium hover:underline"
+            >
+              Show less
+            </button>
+            </span>
+          </div>
+        )}
 
         <div className="flex flex-wrap gap-2 mb-4">
           {project.tech_stack.map((t) => (

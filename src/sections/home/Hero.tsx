@@ -1,10 +1,9 @@
-import heroImg from '../../assets/myphoto.jpeg'
+import heroImg from '../../assets/myphoto.webp'
 import { ResumeMenu } from '../../components/ui/ResumeMenu'
 import type { Header, Home } from '../../types'
 
 interface HeroProps {
   home: Home
-  name: string
   email: string
   resume: Header['links']
 }

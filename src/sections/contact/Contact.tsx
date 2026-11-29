@@ -1,11 +1,5 @@
 import { useState } from 'react'
-import type { Contact as ContactType } from '../../types'
-
-interface ContactProps {
-  contact: ContactType
-}
-
-export function Contact({  }: ContactProps) {
+export function Contact() {
   const [result, setResult] = useState('')
   const [loading, setLoading] = useState(false)
 
@@ -30,7 +24,7 @@ export function Contact({  }: ContactProps) {
       } else {
         setResult('Something went wrong. Please try again.')
       }
-    } catch (error) {
+    } catch {
       setResult('Error sending message. Please try again.')
     } finally {
       setLoading(false)
